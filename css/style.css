@@ -263,7 +263,6 @@ ul { margin: 0; padding: 0; }
 .deco--order { left: 0; width: 100%; top: 240px; aspect-ratio: 1600/3904; background-image: url("../img/bg-order.webp"); }
 
 /* лепестки «О салоне» */
-.page--about 
 /* карусели: стартовый отступ слева (иначе scroll-snap прижимал первую карточку к краю) */
 .carousel { scroll-padding: 0 16px; }
 
@@ -374,4 +373,14 @@ main.page { padding-bottom: 64px; }
   .petal--5 { width: 46vw; right: -14%; }
   .petal--6 { width: 56vw; left: -20%; }
   .petal--7 { width: 160%; left: -30%; }
+}
+
+/* ===== v6 ===== */
+/* фон каталога не зависит от высоты страницы: не «прыгает» при фильтрах (лишнее обрезается) */
+.page--bouquets .deco--bouquets { bottom: auto; height: 1600px; }
+/* мобильная: фоны прозрачнее */
+@media (max-width: 768px) {
+  .page--bouquets .deco--bouquets { height: 2320px; opacity: .55; }
+  .deco--home { opacity: .5; }
+  .deco--order { opacity: .6; }
 }
